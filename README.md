@@ -44,4 +44,4 @@ Watches a folder and uploads every new file to a Telegram channel, oldest first.
 | Project | What it is | Stack |
 |---|---|---|
 | [Production Optimizer](https://github.com/akmxlhilmi/Operational-Research-Project) | Operational research group project for a small factory | PHP, MySQL, JavaScript |
-| [Website](https://github.com/akmxlhilmi/Website) | Source of [akmxlhilmi.com](https://akmxlhilmi.com) | HTML, CSS, JavaScript |
+| [Website](https://github.com/akmxlhilmi/Website) | Personal website, migrated to Cloudflare | HTML, CSS, JavaScript |
