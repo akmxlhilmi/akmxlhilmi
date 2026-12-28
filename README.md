@@ -4,12 +4,12 @@ I'm a student, figuring things out one project at a time. Lately that means Wind
 
 [Website](https://akmxlhilmi.com) · [Instagram](https://instagram.com/akmxlhilmi)
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=rust,python,js,react,tailwind,vite,php,mysql,html,css" alt="Rust, Python, JavaScript, React, Tailwind CSS, Vite, PHP, MySQL, HTML, CSS">
 </p>
 
 <p align="center">
-  <img src="dragon.gif" width="500" alt="Pixel-art red dragon flying and breathing fire">
+  <img src="koi/koi.gif" width="256" alt="Pixel-art koi swimming in a circle">
 </p>
 
 ## Projects
