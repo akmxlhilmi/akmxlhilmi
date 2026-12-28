@@ -8,6 +8,10 @@ I'm a student, figuring things out one project at a time. Lately that means Wind
   <img src="https://skillicons.dev/icons?i=rust,python,js,react,tailwind,vite,php,mysql,html,css" alt="Rust, Python, JavaScript, React, Tailwind CSS, Vite, PHP, MySQL, HTML, CSS">
 </p>
 
+<p align="center">
+  <img src="dragon.gif" width="500" alt="Pixel-art red dragon flying and breathing fire">
+</p>
+
 ## Projects
 
 ### [TikTok Profile Downloader](https://github.com/akmxlhilmi/tiktok-downloader-rust)
