@@ -45,3 +45,10 @@ Watches a folder and uploads every new file to a Telegram channel, oldest first.
 |---|---|---|
 | [Production Optimizer](https://github.com/akmxlhilmi/Operational-Research-Project) | Operational research group project for a small factory | PHP, MySQL, JavaScript |
 | [Website](https://github.com/akmxlhilmi/Website) | Personal website, migrated to Cloudflare | HTML, CSS, JavaScript |
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="snake/dark.svg">
+    <img src="snake/light.svg" alt="Snake eating my GitHub contribution graph">
+  </picture>
+</p>
