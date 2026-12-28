@@ -9,7 +9,7 @@ I'm a student, figuring things out one project at a time. Lately that means Wind
 </p>
 
 <p align="center">
-  <img src="koi/koi.gif" width="512" alt="Pixel-art koi swimming in a circle">
+  <img src="koi/koi.gif" alt="Pixel-art koi swimming in a circle">
 </p>
 
 ## Projects

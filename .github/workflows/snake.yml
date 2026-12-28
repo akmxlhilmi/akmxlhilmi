@@ -21,6 +21,10 @@ jobs:
         with:
           body: white # or black, asagi, tea, gold, platinum
           output-dir: koi
+      - name: Trim the empty edges and double the koi
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq gifsicle
+          gifsicle --batch --crop-transparency --scale 2 -O3 koi/koi.gif
       - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
         with:
           github_user_name: ${{ github.repository_owner }}
